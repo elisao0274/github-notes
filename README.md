@@ -1,3 +1,13 @@
 # Gihub-notes
 * these notes are definitions of version controls
 # Git
+* The actual version controls software
+* Runs on computers and anywhere else you prefer
+* Is an application
+
+# Github
+* A web service that you can sign up, have an account and use git things on the website
+* Runs Git software
+
+# Repository
+* Another word for "project"
