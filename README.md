@@ -11,3 +11,7 @@
 
 # Repository
 * Another word for "project"
+* Storage for files in other words
+* "README" is important for the Repository. It's a description for the project your doing.
+
+# Commit
