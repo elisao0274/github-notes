@@ -15,3 +15,6 @@
 * "README" is important for the Repository. It's a description for the project your doing.
 
 # Commit
+* Another word for "save"
+* Can browse history of the changes you've made
+* Commit hash is a unique identifier 
