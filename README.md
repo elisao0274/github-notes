@@ -1,2 +1,2 @@
 # github-notes
-* Git
+# Git
